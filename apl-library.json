@@ -1,0 +1,20 @@
+{
+  "name": "llama_index_embeddings_langchain",
+  "package": "llama-index-embeddings-langchain",
+  "version": "1.0.0",
+  "title": "مكتبة llama_index_embeddings_langchain — مكتبة llama_index للغة APL للغة APL",
+  "description": "مكتبة llama_index للغة APL. كلمات عربية للغة APL تلف حزمة llama_index.",
+  "entry": "llama_index_embeddings_langchain_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "llama-index-embeddings-langchain"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "llama_index_embeddings_langchain"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-llama_index_embeddings_langchain"
+}
